@@ -1,0 +1,13 @@
+2025-04-19 22:25:16 [110.182.157.53] 接收到表单提交数据: {"site_name":"狗凯之家源码网","pay_type":"2","site_description":"查看谁访问了你的朋友圈","enable_force_pay":"1","wx_appid":"wxeb84f3752ba1fa5c","wx_secret":"b20c0b69161c2cb2604191e4c8d43d7c","wechat_callback_api":"https:\/\/wx.xakaiku.cn\/api.php","epay_pid":"1000","epay_key":"AfBaBSjxtpaeVv","epay_api_url":"https:\/\/baidu.com\/"}
+2025-04-19 22:25:16 [110.182.157.53] 即将更新配置: {"site_name":"狗凯之家源码网","site_description":"查看谁访问了你的朋友圈","enable_force_pay":"1","wx_appid":"wxeb84f3752ba1fa5c","wx_secret":"b20c0b69161c2cb2604191e4c8d43d7c","wechat_callback_api":"https:\/\/wx.xakaiku.cn\/api.php","pay_type":2,"epay_pid":"1000","epay_key":"AfBaBSjxtpaeVv","epay_api_url":"https:\/\/baidu.com\/"}
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [site_name] = [狗凯之家源码网]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [site_description] = [查看谁访问了你的朋友圈]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [enable_force_pay] = [1]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [wx_appid] = [wxeb84f3752ba1fa5c]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [wx_secret] = [b20c0b69161c2cb2604191e4c8d43d7c]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [wechat_callback_api] = [https://wx.xakaiku.cn/api.php]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [pay_type] = [2]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [epay_pid] = [1000]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [epay_key] = [AfBaBSjxtpaeVv]
+2025-04-19 22:25:16 [110.182.157.53] 更新配置 [epay_api_url] = [https://baidu.com/]
+2025-04-19 22:25:16 [110.182.157.53] 所有配置更新成功
